@@ -46,6 +46,6 @@ This GitHub space serves as a living portfolio of my offensive and defensive sec
 
 ## 🤝 Connect with Me
 - **Email:**     rahik3227@gmail.com
-- **LinkedIn:**  linkedin.com/in/azraf-daian-rahik-27ba2b453
+- **LinkedIn:** [Azraf Daian Rahik](https://www.linkedin.com/in/azraf-daian-rahik-27ba2b453)
 - **TryHackMe:** https://tryhackme.com/p/rahik3227
 - **CyLab Security Academy:**   https://learn.cylabacademy.org/profile
